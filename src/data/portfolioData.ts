@@ -133,9 +133,8 @@ export interface PackageTier {
 export const CONTACT_INFO = {
   name: 'Aditya',
   email: 'connectwithaditya02@gmail.com',
-  // Placeholder WhatsApp link: replace 919999999999 with your real country code + number
   whatsappUrl:
-    'https://wa.me/919999999999?text=Hi%20Aditya%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.',
+    'https://wa.me/919140035498?text=Hi%20Aditya%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.',
   location: 'India · Working Globally (US, UK, EU, APAC)',
   availability: 'Available for Q1 2027 engagements · Selective retainers open',
   responseSla: 'Typically responds within 12 business hours',
