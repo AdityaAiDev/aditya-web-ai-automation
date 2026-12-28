@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/aditya-web-ai-automation/',
     plugins: [
       react(),
       tailwindcss(),

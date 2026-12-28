@@ -140,7 +140,7 @@ export function StatsAndAbout() {
               <div className="relative flex-1 overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-900 min-h-[320px]">
                 {!imageError ? (
                   <img
-                    src="/src/assets/images/about_aditya_studio_1797161291675.jpg"
+                    src={`${import.meta.env.BASE_URL}src/assets/images/about_aditya_studio_1797161291675.jpg`}
                     alt="Aditya's minimalist dark slate software engineering workstation with directional lighting"
                     referrerPolicy="no-referrer"
                     onError={() => setImageError(true)}

@@ -463,7 +463,7 @@ export const PROJECTS: ProjectItem[] = [
     headlineMetric: '2.18 Profit Factor · -6.4% Max Drawdown',
     summary:
       'Modular Python algorithmic trading system combining trend regime detection, volatility gating, and Z-score momentum confirmation across equities and index futures.',
-    image: '/src/assets/images/project_algo_engine_1797161293896.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/project_algo_engine_1797161293896.jpg`,
     imageAlt: 'Isometric dark glass visualization of a quantitative multi-filter algorithmic trading engine',
     stack: ['Python', 'Pandas', 'NumPy', 'AsyncIO', 'Broker WebSockets', 'PostgreSQL'],
     caseStudy: {
@@ -495,7 +495,7 @@ export const PROJECTS: ProjectItem[] = [
     headlineMetric: '4.2x Editorial Output · +186% Organic Signups',
     summary:
       'Automated editorial intelligence pipeline that maps SERP entity gaps, builds brand-verified briefs, drafts SEO-structured articles, and syncs directly into headless CMS collections.',
-    image: '/src/assets/images/project_ai_seo_suite_1797161292781.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/project_ai_seo_suite_1797161292781.jpg`,
     imageAlt: 'Frosted glass editorial prisms illuminated by indigo and cyan pipeline paths representing AI SEO automation',
     stack: ['Python', 'FastAPI', 'LLM Workflows', 'Ahrefs API', 'Next.js', 'Sanity CMS'],
     caseStudy: {
@@ -527,7 +527,7 @@ export const PROJECTS: ProjectItem[] = [
     headlineMetric: '1.4M+ Monthly Events · 99.97% Delivery SLA',
     summary:
       'Centralized TypeScript integration gateway synchronizing Stripe billing, HubSpot CRM, fulfillment ERPs, and Slack operational alerts with zero-loss retry queues.',
-    image: '/src/assets/images/project_unified_api_hub_1797161294850.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/project_unified_api_hub_1797161294850.jpg`,
     imageAlt: 'Isometric anodized modular API gateway hub with indigo and cyan fiber conduits',
     stack: ['TypeScript', 'Node.js', 'Express', 'Redis BullMQ', 'PostgreSQL', 'Stripe & HubSpot APIs'],
     caseStudy: {
@@ -559,7 +559,7 @@ export const PROJECTS: ProjectItem[] = [
     headlineMetric: '+310% Non-Brand Organic Traffic in 7 Months',
     summary:
       'Full technical architecture overhaul, Core Web Vitals engineering, and programmatic landing page framework built to capture high-intent commercial search demand.',
-    image: '/src/assets/images/project_technical_seo_engine_1797161294580.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/project_technical_seo_engine_1797161294580.jpg`,
     imageAlt: 'Stepped slate architectural monoliths with indigo and cyan rising search growth contour lines',
     stack: ['Next.js', 'Programmatic SEO', 'GSC API', 'JSON-LD', 'Cloudflare', 'GA4 / PostHog'],
     caseStudy: {
@@ -591,7 +591,7 @@ export const PROJECTS: ProjectItem[] = [
     headlineMetric: '22 Agencies Onboarded · 68% Faster Reporting',
     summary:
       'Multi-tenant React and FastAPI web platform unifying paid media spend, organic search rankings, and CRM pipeline attribution in real time.',
-    image: '/src/assets/images/project_fullstack_saas_1797161294737.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/project_fullstack_saas_1797161294737.jpg`,
     imageAlt: 'Layered dark glass web interface planes illuminated in indigo and cyan over matte slate',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'FastAPI', 'PostgreSQL', 'Google Ads & GSC APIs'],
     caseStudy: {
