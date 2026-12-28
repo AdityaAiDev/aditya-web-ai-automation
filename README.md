@@ -2,6 +2,8 @@
 
 Personal portfolio web application built with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS v4**, and **Motion**.
 
+**Live Demo:** [adityaaidev.github.io/aditya-web-ai-automation](https://adityaaidev.github.io/aditya-web-ai-automation/)
+
 ## Features
 
 - Modern responsive UI with light & dark mode support
